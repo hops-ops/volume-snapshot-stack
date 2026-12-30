@@ -1,7 +1,18 @@
-# Changelog
+### What's changed in v0.1.5
 
-All notable changes to this project are tracked in this file.
+* chore(deps): update unbounded-tech/workflow-simple-release action to v2.1.4 (#12) (by @renovate[bot])
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and version tagging is automated via [vnext](https://github.com/unbounded-tech/vnext)
-on merge to `main`.
+  Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
+* chore(deps): update unbounded-tech/workflow-vnext-tag action to v1.22.4 (#13) (by @renovate[bot])
+
+  Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
+* chore(deps): update helm release snapshot-controller to v5.4.1 (#14) (by @renovate[bot])
+
+  Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
+* fix(deps): publish stack releases for Helm dependency updates (#15) (by @patrickleet)
+
+
+See full diff: [v0.1.4...v0.1.5](https://github.com/hops-ops/volume-snapshot-stack/compare/v0.1.4...v0.1.5)
